@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commander AGBAÏDI - Le Savon qui Guérit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f2f2ee;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    :root {
+      --primary: #6b6f47;
+      --light-bg: #f2f2ee;
+      --card-bg: #f8f8f6;
+      --border: #e7e7e3;
+      --radius: 28px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* HEADER */
+    .header {
+      background: var(--light-bg);
+      padding: 18px 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      font-size: 18px;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      background: var(--primary);
+      color: #fff;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+    }
+
+    .btn-retour {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    /* PAGE COMMANDE */
+    .page-commande {
+      padding: 120px 0 60px;
+      background: var(--light-bg);
+      min-height: 100vh;
+    }
+
+    .commande-container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .commande-container h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .prix-badge {
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #444;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px;
+      border: 2px solid var(--border);
+      border-radius: 15px;
+      font-size: 16px;
+      font-family: 'Inter', sans-serif;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .quantite-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quantite-control input {
+      width: 80px;
+      text-align: center;
+    }
+
+    .quantite-btn {
+      width: 40px;
+      height: 40px;
+      background: var(--card-bg);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .quantite-btn:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .total {
+      background: var(--primary);
+      color: white;
+      padding: 15px 20px;
+      border-radius: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 25px 0;
+    }
+
+    .btn-confirmer {
+      width: 100%;
+      padding: 16px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-confirmer:hover {
+      background: #8b8f5e;
+      transform: scale(1.02);
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-container {
+      text-align: center;
+      margin-top: 25px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: scale(1.02);
+    }
+
+    /* Confirmation Message */
+    .confirmation {
+      display: none;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .confirmation.show {
+      display: block;
+    }
+
+    .confirmation-icon {
+      font-size: 60px;
+      margin-bottom: 15px;
+    }
+
+    .confirmation h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .recap-commande {
+      background: #f5f5f5;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .btn-retour-accueil {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .commande-container {
+        padding: 25px;
+        margin: 0 20px;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-content">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">💧</div>
+      AGBAÏDI
+    </a>
+    <a href="index.html" class="btn-retour">← Retour à l'accueil</a>
+  </div>
+</header>
+
+<section class="page-commande">
+  <div class="commande-container">
+    <h1>📦 Passer votre commande</h1>
+    <div class="prix-badge">Savon AGBAÏDI - 2000 FCFA</div>
+    
+    <!-- Formulaire avec Formspree (envoi automatique) -->
+    <form id="commandeForm" action="https://formspree.io/f/mbdpryyd" method="POST">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Prénom *</label>
+          <input type="text" name="prenom" id="prenom" required placeholder="Votre prénom">
+        </div>
+        <div class="form-group">
+          <label>Nom *</label>
+          <input type="text" name="nom" id="nom" required placeholder="Votre nom">
+        </div>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>Téléphone *</label>
+          <input type="tel" name="telephone" id="telephone" required placeholder="+229 XX XX XX XX">
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" id="email" placeholder="votre@email.com">
+        </div>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>Pays *</label>
+          <select name="pays" id="pays">
+            <option>Bénin</option>
+            <option>Togo</option>
+            <option>Côte d'Ivoire</option>
+            <option>Sénégal</option>
+            <option>Nigeria</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Ville *</label>
+          <input type="text" name="ville" id="ville" required placeholder="Cotonou, Porto-Novo...">
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>Adresse de livraison *</label>
+        <textarea name="adresse" id="adresse" rows="2" required placeholder="Votre adresse complète (quartier, rue, porte...)"></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label>Quantité</label>
+        <div class="quantite-control">
+          <button type="button" class="quantite-btn" id="moins">-</button>
+          <input type="number" name="quantite" id="quantite" value="1" min="1" max="20" readonly>
+          <button type="button" class="quantite-btn" id="plus">+</button>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>Instructions spéciales (optionnel)</label>
+        <textarea name="message" id="message" rows="2" placeholder="Précisions sur votre commande..."></textarea>
+      </div>
+      
+      <!-- Champ caché pour le total (calculé automatiquement) -->
+      <input type="hidden" name="total" id="totalHidden" value="2000 FCFA">
+      
+      <div class="total">
+        <span>Total à payer :</span>
+        <span id="totalAffichage">2000 FCFA</span>
+      </div>
+      
+      <button type="submit" class="btn-confirmer">✅ Confirmer la commande</button>
+    </form>
+    
+    <!-- Alternative WhatsApp -->
+    <div class="whatsapp-container">
+      <p style="color: #666; margin-bottom: 10px;">📱 Vous préférez commander sur WhatsApp ?</p>
+      <a href="#" id="whatsappBtn" class="btn-whatsapp" target="_blank">
+        💬 Commander sur WhatsApp
+      </a>
+    </div>
+    
+    <!-- Message de confirmation -->
+    <div id="confirmation" class="confirmation">
+      <div class="confirmation-icon">✅</div>
+      <h3>Commande envoyée !</h3>
+      <p>Merci pour votre commande. Nous vous contacterons sous 24h.</p>
+      <div id="recapCommande" class="recap-commande"></div>
+      <a href="index.html" class="btn-retour-accueil">← Retour à l'accueil</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const PRIX = 2000;
+  const quantiteInput = document.getElementById('quantite');
+  const totalSpan = document.getElementById('totalAffichage');
+  const totalHidden = document.getElementById('totalHidden');
+  
+  // Gestion de la quantité
+  document.getElementById('plus').addEventListener('click', () => {
+    let val = parseInt(quantiteInput.value);
+    if (val < 20) {
+      quantiteInput.value = val + 1;
+      const total = quantiteInput.value * PRIX;
+      totalSpan.textContent = total + ' FCFA';
+      totalHidden.value = total + ' FCFA';
+    }
+  });
+  
+  document.getElementById('moins').addEventListener('click', () => {
+    let val = parseInt(quantiteInput.value);
+    if (val > 1) {
+      quantiteInput.value = val - 1;
+      const total = quantiteInput.value * PRIX;
+      totalSpan.textContent = total + ' FCFA';
+      totalHidden.value = total + ' FCFA';
+    }
+  });
+  
+  // WhatsApp : construire le message avec les données du formulaire
+  function construireMessageWhatsApp() {
+    const prenom = document.getElementById('prenom').value || 'Non précisé';
+    const nom = document.getElementById('nom').value || 'Non précisé';
+    const telephone = document.getElementById('telephone').value || 'Non précisé';
+    const email = document.getElementById('email').value || 'Non précisé';
+    const pays = document.getElementById('pays').value;
+    const ville = document.getElementById('ville').value || 'Non précisé';
+    const adresse = document.getElementById('adresse').value || 'Non précisé';
+    const quantite = quantiteInput.value;
+    const message = document.getElementById('message').value || 'Aucune instruction';
+    const total = quantite * PRIX;
+    
+    return `📦 NOUVELLE COMMANDE AGBAÏDI 📦
+    
+👤 Client : ${prenom} ${nom}
+📞 Téléphone : ${telephone}
+📧 Email : ${email}
+📍 Adresse : ${adresse}, ${ville}, ${pays}
+
+🧼 Produit : Savon AGBAÏDI
+🔢 Quantité : ${quantite}
+💰 Total : ${total} FCFA
+
+📝 Instructions : ${message}`;
+  }
+  
+  // Bouton WhatsApp
+  document.getElementById('whatsappBtn').addEventListener('click', function(e) {
+    e.preventDefault();
+    const message = construireMessageWhatsApp();
+    const numero = '2290156519069'; // Ton numéro WhatsApp
+    const url = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
+    window.open(url, '_blank');
+  });
+  
+  // Formspree : gestion de l'affichage après envoi
+  const form = document.getElementById('commandeForm');
+  form.addEventListener('submit', function(e) {
+    // On laisse Formspree faire l'envoi, mais on prépare l'affichage de confirmation
+    // Le formulaire va se soumettre normalement vers Formspree
+    
+    // Récupérer les données pour l'affichage
+    const commande = {
+      prenom: document.getElementById('prenom').value,
+      nom: document.getElementById('nom').value,
+      telephone: document.getElementById('telephone').value,
+      email: document.getElementById('email').value || 'Non fourni',
+      pays: document.getElementById('pays').value,
+      ville: document.getElementById('ville').value,
+      adresse: document.getElementById('adresse').value,
+      quantite: quantiteInput.value,
+      message: document.getElementById('message').value || 'Aucune instruction',
+      total: (quantiteInput.value * PRIX) + ' FCFA'
+    };
+    
+    // Sauvegarder dans localStorage pour l'affichage après redirection
+    localStorage.setItem('commandeRecap', JSON.stringify(commande));
+    
+    // Le formulaire va s'envoyer normalement vers Formspree
+    // Formspree redirige vers une page de remerciement
+  });
+  
+  // Vérifier si on revient après une commande Formspree
+  if (window.location.search.includes('success') || localStorage.getItem('commandeRecap')) {
+    const recapData = localStorage.getItem('commandeRecap');
+    if (recapData) {
+      const commande = JSON.parse(recapData);
+      document.getElementById('recapCommande').innerHTML = `
+        <strong>Récapitulatif de votre commande :</strong><br>
+        👤 ${commande.prenom} ${commande.nom}<br>
+        📞 ${commande.telephone}<br>
+        📧 ${commande.email}<br>
+        📍 ${commande.adresse}, ${commande.ville}, ${commande.pays}<br>
+        🧼 ${commande.quantite} savon(s)<br>
+        💰 ${commande.total}<br>
+        📝 ${commande.message}
+      `;
+      document.getElementById('commandeForm').style.display = 'none';
+      document.getElementById('confirmation').classList.add('show');
+      localStorage.removeItem('commandeRecap');
+    }
+  }
+</script>
+
+</body>
+</html>
