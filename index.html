@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AGBAÏDI - Le Savon qui Guérit</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGBAÏDI - Le Savon qui Guérit</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -19,21 +18,18 @@
       AGBAÏDI
     </div>
     
-    <!-- Menu burger (les trois traits) -->
     <div class="menu-toggle" id="burger-menu">
       <span></span>
       <span></span>
       <span></span>
     </div>
     
-    <!-- Menu de navigation (caché par défaut) -->
     <nav class="nav-menu" id="navMenu">
       <ul class="nav-links">
         <li><a href="#maladies" class="nav-link">Vertus</a></li>
         <li><a href="#mode-emploi" class="nav-link">Mode d'emploi</a></li>
-        <li><a href="#commander" class="nav-link">Commander</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
-        <li><a href="#commander" class="nav-link commander-btn">Commander maintenant</a></li>
+        <li><a href="commande.html" class="nav-link commander-btn">Commander maintenant</a></li>
       </ul>
     </nav>
   </div>
@@ -41,115 +37,327 @@
 
 <section class="hero">
   <div class="container">
-    <div class="badge">
-      L'EXCELLENCE DE LA PHARMACOPÉE BÉNINOISE
-    </div>
-
-    <h1>
-      AGBAÏDI <br>
-      <span>Le Savon qui Guérit</span>
-    </h1>
-
-    <p>
-      Une boule de savon thérapeutique ancestrale pour guérir,
-      protéger et rajeunir votre corps.
-    </p>
-
-    <a href="#commander" class="btn-primary">
-      Acheter - 2000 FCFA →
-    </a>
+    <div class="badge">L'EXCELLENCE DE LA PHARMACOPÉE BÉNINOISE</div>
+    <h1>AGBAÏDI <br><span>Le Savon qui Guérit</span></h1>
+    <p>Une boule de savon thérapeutique ancestrale pour guérir, protéger et rajeunir votre corps.</p>
+    <a href="#commander" class="btn-primary">Acheter - 2000 FCFA →</a>
   </div>
 </section>
 
 <section class="discover">
   <div class="container">
-    <a href="#maladies" class="discover-btn">
-      Découvrir les vertus
-    </a>
+    <a href="#maladies" class="discover-btn">Découvrir les vertus</a>
   </div>
 </section>
 
-<!-- ================= SECTION MALADIES (VERTUS) ================= -->
+<!-- SECTION MALADIES -->
 <section id="maladies" class="treatments">
   <div class="container">
     <h2>Maladies Traitées</h2>
-    <p class="subtitle">
-      Une solution naturelle pour une multitude de maux du quotidien et de maladies chroniques.
-    </p>
-
+    <p class="subtitle">Une solution naturelle pour une multitude de maux du quotidien et de maladies chroniques.</p>
     <div class="treatments-list">
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Foie</h3><p>Traitement efficace</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Foie</h3><p>Traitement efficace</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Cancer</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Cancer</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux de tête</h3><p>Un verre (verser le liquide sur la tête sans le faire mousse)</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux de tête</h3><p>Verser le liquide sur la tête sans faire mousse</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux d'oreille</h3><p>Deux gouttes dans l'oreille</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux d'oreille</h3><p>Deux gouttes dans l'oreille</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux de dent</h3><p>Poser du coton imbibé sur la dent malade</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux de dent</h3><p>Poser du coton imbibé sur la dent malade</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Angine</h3><p>3 fois/jour, gargarisme et passer sur la partie malade sans frotter</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Angine</h3><p>3 fois/jour, gargarisme</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Asthme</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Asthme</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Ulcère d'estomac</h3><p>2 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Ulcère d'estomac</h3><p>2 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Plaie de l'utérus</h3><p>Boire et l'utiliser pour la toilette intime</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Plaie de l'utérus</h3><p>Boire et l'utiliser pour la toilette intime</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Règle douloureuse, rhumatisme, blessure simple</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Règle douloureuse, rhumatisme</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Hémorroïde</h3><p>Boire 3 fois et passer sur la partie sortie</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Hémorroïde</h3><p>Boire 3 fois et passer sur la partie sortie</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Variole</h3><p>2 fois/jour et passer sur le corps</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Variole</h3><p>2 fois/jour et passer sur le corps</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Varicelle et fièvre typhoïde</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Varicelle et fièvre typhoïde</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Dartre</h3><p>2 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Dartre</h3><p>2 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux de ventre et paludisme</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux de ventre et paludisme</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Abcès</h3><p>2 fois et passer sur la partie sans le faire mousser</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Abcès</h3><p>2 fois et passer sur la partie sans le faire mousser</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Attaque</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Attaque</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux de hanche</h3><p>3 fois et passer sur la partie sans frotter</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux de hanche</h3><p>3 fois et passer sur la partie sans frotter</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Enflement des pieds</h3><p>3 fois et passer sur la partie sans frotter</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Enflement des pieds</h3><p>3 fois et passer sur la partie sans frotter</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Enflement des genoux</h3><p>3 fois et passer sur la partie sans frotter</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Enflement des genoux</h3><p>3 fois et passer sur la partie sans frotter</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Epilepsie</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Epilepsie</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Empoisonnement</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Empoisonnement</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Stérilité masculine, Impuissance</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Stérilité masculine, Impuissance</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Tension</h3><p>1 fois/jour, Gros bouton</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Tension</h3><p>1 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Maux de cœur</h3><p>2 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Maux de cœur</h3><p>2 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Stérilité Féminine, fibrome</h3><p>2 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Stérilité Féminine, fibrome</h3><p>2 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Fièvre choléra</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Fièvre choléra</h3><p>3 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Parasite</h3><p>2 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Parasite</h3><p>2 fois/jour</p></div>
+      </div>
 
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"></path><polyline points="3 12 7 12 9 9 11 15 13 12 21 12"></polyline></svg></div><div><h3>Tuberculose et autres toux</h3><p>3 fois/jour</p></div></div>
+      <div class="card">
+        <div class="icon">
+          <svg viewBox="0 0 60 50" class="heart-ecg">
+            <path d="M30,45 C30,45 10,30 10,18 C10,10 15,5 22,5 C27,5 30,8 30,12 C30,8 33,5 38,5 C45,5 50,10 50,18 C50,30 30,45 30,45Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <polyline points="20,28 23,28 25,22 27,34 30,28 34,28 36,24 38,32 40,28" fill="none" stroke="currentColor" stroke-width="1.5" class="ecg-line-inside"/>
+          </svg>
+        </div>
+        <div><h3>Tuberculose et autres toux</h3><p>3 fois/jour</p></div>
+      </div>
 
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION MODE D'EMPLOI ================= -->
+<!-- SECTION MODE D'EMPLOI -->
 <section id="mode-emploi" class="mode-emploi">
   <div class="container">
     <h2>Comment l'utiliser ?</h2>
     <p class="subtitle">Préparation traditionnelle du savon AGBAÏDI</p>
     
     <div class="etapes-grid">
-      
-      <!-- Étape 1 -->
       <div class="etape-card">
         <div class="etape-number">1</div>
         <h3>Préparation du mélange</h3>
@@ -157,7 +365,6 @@
         <div class="etape-icon">💧</div>
       </div>
       
-      <!-- Étape 2 -->
       <div class="etape-card">
         <div class="etape-number">2</div>
         <h3>Dosage</h3>
@@ -165,17 +372,14 @@
         <div class="etape-icon">🥛</div>
       </div>
       
-      <!-- Étape 3 -->
       <div class="etape-card">
         <div class="etape-number">3</div>
         <h3>Consommation</h3>
         <p>Boire le mélange dilué selon la <strong>fréquence indiquée</strong> pour votre pathologie.</p>
         <div class="etape-icon">🧴</div>
       </div>
-      
     </div>
     
-    <!-- Note importante -->
     <div class="note-importante">
       <div class="note-icon">📌</div>
       <div class="note-content">
@@ -183,34 +387,29 @@
         <p>Pour le maintien de la santé et le rajeunissement, boire le mélange <strong>deux fois par jour</strong>.</p>
       </div>
     </div>
-    
   </div>
 </section>
 
-<!-- ================= SECTION PRÊT À COMMANDER ================= -->
+<!-- SECTION PRÊT À COMMANDER -->
 <section id="commander" class="commande-rapide">
   <div class="container">
     <div class="commande-box">
       <h2>Prêt à commander ?</h2>
       <p class="produit-nom">Savon AGBAÏDI</p>
       <p class="produit-prix">2000 FCFA</p>
-      <a href="commande.html" class="btn-commander">
-        Commander maintenant →
-      </a>
+      <a href="commande.html" class="btn-commander">Commander maintenant →</a>
       <p class="livraison-info">📦 Livraison partout au Bénin et en Afrique</p>
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION NOUS TROUVER (CONTACT) ================= -->
+<!-- SECTION NOUS TROUVER (CONTACT) -->
 <section id="contact" class="contact-section">
   <div class="container">
     <h2>Nous trouver</h2>
     <p class="contact-intro">Nous sommes basés à Cotonou, au Bénin. N'hésitez pas à nous rendre visite ou à nous appeler pour toute question.</p>
     
     <div class="contact-grid">
-      
-      <!-- Adresse -->
       <div class="contact-item">
         <div class="contact-icon">📍</div>
         <div class="contact-details">
@@ -219,7 +418,6 @@
         </div>
       </div>
       
-      <!-- Téléphones -->
       <div class="contact-item">
         <div class="contact-icon">📞</div>
         <div class="contact-details">
@@ -228,7 +426,6 @@
         </div>
       </div>
       
-      <!-- Email -->
       <div class="contact-item">
         <div class="contact-icon">📧</div>
         <div class="contact-details">
@@ -236,16 +433,13 @@
           <p>entrenous0325@gmail.com</p>
         </div>
       </div>
-      
     </div>
   </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
 <footer class="footer">
   <div class="container">
-    
-    <!-- Partie principale du footer -->
     <div class="footer-main">
       <div class="footer-location">
         <h3>AGBAÏDI</h3>
@@ -253,7 +447,6 @@
       </div>
     </div>
     
-    <!-- Barre de copyright et crédits (TOUT EN BAS) -->
     <div class="footer-credits">
       <div class="footer-bottom">
         <p class="copyright">© 2026 Savon AGBAÏDI. Tous droits réservés.</p>
@@ -262,21 +455,16 @@
         <p class="credit">Conçu par <strong>Carlos TODAN</strong> <span class="developer-tag">(Jeune développeur web)</span></p>
       </div>
     </div>
-    
   </div>
 </footer>
 
 <script>
-  // Menu burger
   const burger = document.getElementById('burger-menu');
   const navMenu = document.getElementById('navMenu');
-  
-  // Créer un overlay
   const overlay = document.createElement('div');
   overlay.className = 'overlay';
   document.body.appendChild(overlay);
   
-  // Ouvrir/fermer le menu
   burger.addEventListener('click', function() {
     this.classList.toggle('active');
     navMenu.classList.toggle('active');
@@ -284,7 +472,6 @@
     document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
   });
   
-  // Fermer le menu quand on clique sur l'overlay
   overlay.addEventListener('click', function() {
     burger.classList.remove('active');
     navMenu.classList.remove('active');
@@ -292,7 +479,6 @@
     document.body.style.overflow = '';
   });
   
-  // Fermer le menu quand on clique sur un lien
   document.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', function() {
       burger.classList.remove('active');
@@ -302,21 +488,16 @@
     });
   });
   
-  // Smooth scroll pour tous les liens internes
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       e.preventDefault();
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
-        target.scrollIntoView({
-          behavior: 'smooth',
-          block: 'start'
-        });
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
   });
   
-  // Effet header au défilement
   window.addEventListener('scroll', function() {
     const header = document.querySelector('.header-fixed');
     if (window.scrollY > 50) {
@@ -324,101 +505,61 @@
     } else {
       header.classList.remove('header-scrolled');
     }
-  });
+  });                                                      
 </script>
-<style>
+  <style>
   /* ================= RESET ================= */
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family:'Inter',sans-serif;
-  background:#ffffff;
-  color:#222;
-  line-height:1.6;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #222;
+  line-height: 1.6;
 }
 
-/* ================= VARIABLES ================= */
 :root {
-  --primary:#6b6f47;
-  --light-bg:#f2f2ee;
-  --card-bg:#f8f8f6;
-  --border:#e7e7e3;
-  --radius:28px;
+  --primary: #6b6f47;
+  --light-bg: #f2f2ee;
+  --card-bg: #f8f8f6;
+  --border: #e7e7e3;
+  --radius: 28px;
 }
 
-/* ================= CONTAINER ================= */
 .container {
-  width:90%;
-  max-width:1200px;
-  margin:auto;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
 }
 
-/* ================= HEADER ================= */
+/* HEADER FIXE */
 .header {
-  background:var(--light-bg);
-  padding:18px 0;
+  background: var(--light-bg);
+  padding: 18px 0;
   position: relative;
   z-index: 1000;
 }
 
-.header-content {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-
-.logo {
-  display:flex;
-  align-items:center;
-  font-weight:600;
-  font-size:18px;
-  color:var(--primary);
-}
-
-.logo-icon {
-  background:var(--primary);
-  color:#fff;
-  width:40px;
-  height:40px;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  margin-right:10px;
-}
-
-/* ================= HEADER FIXE ================= */
 .header-fixed {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   background: var(--light-bg);
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   z-index: 1000;
-  animation: slideDown 0.3s ease;
   transition: all 0.3s ease;
 }
 
-@keyframes slideDown {
-  from {
-    transform: translateY(-100%);
-  }
-  to {
-    transform: translateY(0);
-  }
-}
-
-/* Effet header au défilement */
 .header-scrolled {
   padding: 8px 0 !important;
   background: rgba(242, 242, 238, 0.95) !important;
   backdrop-filter: blur(5px);
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
 }
 
 .header-scrolled .logo {
@@ -428,22 +569,35 @@ body {
 .header-scrolled .logo-icon {
   width: 35px;
   height: 35px;
-  font-size: 14px;
 }
 
-.header-scrolled .menu-toggle span {
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.logo-icon {
   background: var(--primary);
-  width: 25px;
-  height: 2px;
-  margin: 5px 0;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
 }
 
-/* Ajustement du contenu principal pour ne pas être caché sous le header fixe */
-.hero {
-  margin-top: 80px;
-}
-
-/* ================= MENU BURGER ================= */
+/* MENU BURGER */
 .menu-toggle {
   cursor: pointer;
   z-index: 1001;
@@ -458,7 +612,6 @@ body {
   transition: 0.3s;
 }
 
-/* Animation du burger */
 .menu-toggle.active span:nth-child(1) {
   transform: rotate(45deg) translate(6px, 6px);
 }
@@ -471,7 +624,6 @@ body {
   transform: rotate(-45deg) translate(8px, -8px);
 }
 
-/* Menu de navigation */
 .nav-menu {
   position: fixed;
   top: 0;
@@ -480,7 +632,7 @@ body {
   max-width: 400px;
   height: 100vh;
   background: white;
-  box-shadow: -5px 0 30px rgba(0,0,0,0.1);
+  box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
   padding: 100px 40px;
   transition: 0.4s ease-in-out;
   z-index: 999;
@@ -492,7 +644,6 @@ body {
 
 .nav-links {
   list-style: none;
-  padding: 0;
 }
 
 .nav-links li {
@@ -505,7 +656,6 @@ body {
   font-size: 24px;
   font-weight: 500;
   transition: 0.3s;
-  position: relative;
   display: inline-block;
 }
 
@@ -513,29 +663,12 @@ body {
   transform: translateX(10px);
 }
 
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: -5px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: var(--primary);
-  transition: 0.3s;
-}
-
-.nav-link:hover::after {
-  width: 100%;
-}
-
 .commander-btn {
   background: var(--primary);
   color: white !important;
   padding: 15px 30px;
   border-radius: 50px;
-  font-size: 20px;
-  display: inline-block;
-  width: 100%;
+  display: block;
   text-align: center;
 }
 
@@ -544,18 +677,13 @@ body {
   transform: translateX(0) !important;
 }
 
-.commander-btn::after {
-  display: none;
-}
-
-/* Overlay */
 .overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.5);
+  background: rgba(0, 0, 0, 0.5);
   z-index: 998;
   opacity: 0;
   visibility: hidden;
@@ -567,137 +695,170 @@ body {
   visibility: visible;
 }
 
-/* ================= HERO ================= */
+/* HERO */
 .hero {
-  background:var(--primary);
-  color:#fff;
-  padding:90px 0;
-  text-align:center;
+  background: var(--primary);
+  color: #fff;
+  padding: 120px 0 60px;
+  text-align: center;
+  margin-top: 0;
 }
 
 .badge {
-  border:1px solid rgba(255,255,255,0.4);
-  padding:10px 20px;
-  border-radius:40px;
-  display:inline-block;
-  font-size:12px;
-  letter-spacing:2px;
-  margin-bottom:30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 20px;
+  border-radius: 40px;
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
 }
 
 .hero h1 {
-  font-family:'Playfair Display',serif;
-  font-size:48px;
-  margin-bottom:20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 20px;
 }
 
 .hero h1 span {
-  font-style:italic;
-  font-weight:400;
+  font-style: italic;
+  font-weight: 400;
 }
 
 .hero p {
-  font-size:18px;
-  opacity:0.9;
-  margin-bottom:40px;
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 40px;
 }
 
 .btn-primary {
-  display:inline-block;
-  background:#fff;
-  color:var(--primary);
-  padding:18px 40px;
-  border-radius:40px;
-  text-decoration:none;
-  font-weight:600;
-  transition:.3s;
+  display: inline-block;
+  background: #fff;
+  color: var(--primary);
+  padding: 18px 40px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
 }
 
 .btn-primary:hover {
-  transform:translateY(-4px);
-  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* ================= DISCOVER ================= */
+/* DISCOVER */
 .discover {
-  background:var(--primary);
-  padding:30px 0 70px;
-  text-align:center;
+  background: var(--primary);
+  padding: 30px 0 70px;
+  text-align: center;
 }
 
 .discover-btn {
-  border:1px solid rgba(255,255,255,0.4);
-  padding:14px 30px;
-  border-radius:40px;
-  display:inline-block;
-  color:#fff;
-  text-decoration:none;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 14px 30px;
+  border-radius: 40px;
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
 }
 
-/* ================= TREATMENTS ================= */
+/* TRAITEMENTS */
 .treatments {
-  padding:70px 0;
+  padding: 70px 0;
 }
 
 .treatments h2 {
-  font-family:'Playfair Display',serif;
-  font-size:34px;
-  text-align:center;
-  margin-bottom:15px;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  text-align: center;
+  margin-bottom: 15px;
 }
 
 .subtitle {
-  text-align:center;
-  color:#777;
-  margin-bottom:45px;
-  font-style:italic;
+  text-align: center;
+  color: #777;
+  margin-bottom: 45px;
+  font-style: italic;
 }
 
 .treatments-list {
-  display:flex;
-  flex-direction:column;
-  gap:25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 
-/* ================= CARD ================= */
 .card {
-  background:var(--card-bg);
-  padding:28px;
-  border-radius:var(--radius);
-  display:flex;
-  align-items:center;
-  gap:20px;
-  border:1px solid var(--border);
-  box-shadow:0 10px 25px rgba(0,0,0,0.05);
-  transition:.3s;
+  background: var(--card-bg);
+  padding: 28px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
 }
 
 .card:hover {
-  transform:translateY(-6px);
-  box-shadow:0 18px 40px rgba(0,0,0,0.08);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
 }
 
-.card .icon {
-  color:var(--primary);
+/* CŒUR AVEC ECG INTÉGRÉ */
+.card .icon svg {
+  width: 50px;
+  height: 50px;
+  animation: heartbeat 1.2s ease-in-out infinite;
+  transform-origin: center;
 }
 
-.card svg {
-  width:26px;
-  height:26px;
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.ecg-line-inside {
+  stroke-dasharray: 50;
+  stroke-dashoffset: 50;
+  animation: drawECG 1.5s ease-in-out infinite;
+}
+
+@keyframes drawECG {
+  0% {
+    stroke-dashoffset: 50;
+    opacity: 0.3;
+  }
+  50% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -50;
+    opacity: 0.3;
+  }
+}
+
+.card:hover .heart-ecg {
+  transform: scale(1.05);
+  transition: 0.3s;
 }
 
 .card h3 {
-  font-size:20px;
-  margin-bottom:6px;
+  font-size: 20px;
+  margin-bottom: 6px;
 }
 
 .card p {
-  font-size:15px;
-  color:#666;
-  font-style:italic;
+  font-size: 15px;
+  color: #666;
+  font-style: italic;
 }
 
-/* ================= MODE D'EMPLOI ================= */
+/* MODE D'EMPLOI */
 .mode-emploi {
   padding: 80px 0;
   background: white;
@@ -723,7 +884,6 @@ body {
   padding: 40px 25px;
   border-radius: var(--radius);
   text-align: center;
-  position: relative;
   border: 1px solid var(--border);
   transition: 0.3s;
 }
@@ -783,7 +943,6 @@ body {
   font-size: 18px;
   color: var(--primary);
   margin-bottom: 5px;
-  letter-spacing: 1px;
 }
 
 .note-content p {
@@ -791,7 +950,7 @@ body {
   color: #444;
 }
 
-/* ================= COMMANDE RAPIDE ================= */
+/* COMMANDE RAPIDE */
 .commande-rapide {
   padding: 60px 0;
   background: linear-gradient(135deg, var(--primary) 0%, #8b8f5e 100%);
@@ -804,7 +963,7 @@ body {
   padding: 50px 40px;
   border-radius: var(--radius);
   text-align: center;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
 .commande-box h2 {
@@ -854,7 +1013,7 @@ body {
   margin-top: 15px;
 }
 
-/* ================= NOUS TROUVER (CONTACT) ================= */
+/* CONTACT */
 .contact-section {
   padding: 80px 0;
   background: var(--light-bg);
@@ -881,7 +1040,7 @@ body {
   max-width: 800px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px;
 }
 
@@ -889,12 +1048,11 @@ body {
   background: white;
   padding: 30px;
   border-radius: 20px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-  transition: 0.3s;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 20px;
   border: 1px solid var(--border);
+  transition: 0.3s;
 }
 
 .contact-item:hover {
@@ -918,21 +1076,18 @@ body {
   color: var(--primary);
   font-size: 20px;
   margin-bottom: 10px;
-  font-weight: 600;
 }
 
 .contact-details p {
   color: #555;
   line-height: 1.6;
-  font-size: 16px;
 }
 
-/* ================= FOOTER ================= */
+/* FOOTER */
 .footer {
   background: var(--primary);
   color: white;
   padding: 60px 0 0;
-  margin-top: 0;
 }
 
 .footer-main {
@@ -956,9 +1111,8 @@ body {
   opacity: 0.9;
 }
 
-/* Section des crédits (TOUT EN BAS) */
 .footer-credits {
-  border-top: 1px solid rgba(255,255,255,0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   padding: 25px 0;
   display: flex;
   justify-content: space-between;
@@ -992,21 +1146,24 @@ body {
   margin-left: 5px;
 }
 
-/* ================= SMOOTH SCROLL ================= */
+/* SMOOTH SCROLL */
 html {
   scroll-behavior: smooth;
 }
 
-#maladies, #mode-emploi, #commander, #contact {
+#maladies,
+#mode-emploi,
+#commander,
+#contact {
   scroll-margin-top: 100px;
 }
 
-/* ================= RESPONSIVE ================= */
-@media (min-width:769px) {
+/* RESPONSIVE */
+@media (min-width: 769px) {
   .menu-toggle {
     display: none;
   }
-  
+
   .nav-menu {
     position: static;
     width: auto;
@@ -1014,24 +1171,22 @@ html {
     background: transparent;
     box-shadow: none;
     padding: 0;
-    right: 0;
   }
-  
+
   .nav-links {
     display: flex;
     gap: 30px;
     align-items: center;
   }
-  
+
   .nav-links li {
     margin-bottom: 0;
   }
-  
+
   .nav-link {
     font-size: 16px;
-    color: var(--primary);
   }
-  
+
   .commander-btn {
     padding: 10px 20px;
     font-size: 16px;
@@ -1039,53 +1194,50 @@ html {
   }
 }
 
-@media (max-width:768px) {
+@media (max-width: 768px) {
   .hero h1 {
-    font-size: 48px;
+    font-size: 36px;
   }
-  
+
   .etapes-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .note-importante {
     flex-direction: column;
     text-align: center;
   }
-  
+
   .commande-box {
     margin: 0 20px;
     padding: 30px 20px;
   }
-  
+
   .produit-prix {
     font-size: 28px;
   }
-  
+
   .contact-grid {
     grid-template-columns: 1fr;
     padding: 0 20px;
   }
-  
+
   .contact-item {
     flex-direction: column;
     text-align: center;
-    align-items: center;
   }
-  
+
   .footer-credits {
     flex-direction: column;
     text-align: center;
-    gap: 10px;
-    padding: 20px 0;
   }
-  
+
   .credit {
     display: flex;
     flex-direction: column;
     gap: 3px;
   }
-  
+
   .developer-tag {
     margin-left: 0;
   }
